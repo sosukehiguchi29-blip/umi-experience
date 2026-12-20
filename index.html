@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小さなWeb体験3作｜リズムゲーム・二択診断モンスター・星座作り</title>
+<meta name="description" content="登録不要で遊べる小さなWeb体験。リズム感テストの太鼓ゲーム、二択診断で生まれるモンスター、友達と星座を作る星つなぎリレー。">
+<style>body{font-family:serif;background:#14100c;color:#f1e6cd;margin:0;padding:32px 18px;line-height:1.9}
+main{max-width:640px;margin:auto}a{color:#e8c97a}li{margin:18px 0}</style><link rel="canonical" href="https://sosukehiguchi29-blip.github.io/umi-experience/">
+</head>
+<body><main><h1>小さなWeb体験3作</h1>
+<p>その場で遊べて、友達に渡せる体験です。登録もダウンロードもいりません。</p>
+<ul>
+<li><a href="duet/">今日の指先デュエット</a> ― リズム感テスト。お手本を聞いて太鼓をたたき、称号をもらう。</li>
+<li><a href="monster/">あいことばモンスター図鑑</a> ― 二択診断でモンスターが生まれ、友達と合体する。</li>
+<li><a href="star-relay/">星つなぎリレー</a> ― 星をひとつ置いて渡し、12人で星座を完成させる。</li>
+</ul></main><script>
+/* 実験の計測：回数だけを数える。名前・入力内容は送らない */
+window.countEvent=function(name){
+  try{fetch("https://abacus.jasoncameron.dev/hit/umi-experience-20261220/"+name,{mode:"no-cors",keepalive:true}).catch(()=>{});}catch(e){}
+};
+countEvent("index-view");
+</script>
+</body></html>

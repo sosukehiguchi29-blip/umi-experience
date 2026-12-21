@@ -475,9 +475,12 @@ function unlockAudio(){
 document.addEventListener("pointerdown",unlockAudio,{capture:true,passive:true});
 document.addEventListener("touchstart",unlockAudio,{capture:true,passive:true});
 document.addEventListener("keydown",unlockAudio,{capture:true});
+document.addEventListener("pointerup",unlockAudio,{capture:true,passive:true});
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)unlockAudio()});
 const SCALE=[0,2,4,7,9,12,14,16,19,21,24,26]; /* ペンタトニック。12人で2オクターブ登る */
 function pluck(index,when,vol){
   const ac=ensureAudio();if(!ac)return;
+  if(ac.state!=="running"&&!when){ac.resume().then(()=>pluck(index,null,vol)).catch(()=>{});return}
   const t0=when||ac.currentTime+(ac.state==="running"?0:.08);
   const freq=392*Math.pow(2,SCALE[clamp(index,0,11)]/12);
   const master=ac.createGain();

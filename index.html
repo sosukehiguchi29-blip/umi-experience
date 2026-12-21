@@ -1,22 +1,35 @@
 <!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>小さなWeb体験3作｜リズムゲーム・二択診断モンスター・星座作り</title>
 <meta name="description" content="登録不要で遊べる小さなWeb体験。リズム感テストの太鼓ゲーム、二択診断で生まれるモンスター、友達と星座を作る星つなぎリレー。">
-<style>body{font-family:serif;background:#14100c;color:#f1e6cd;margin:0;padding:32px 18px;line-height:1.9}
-main{max-width:640px;margin:auto}a{color:#e8c97a}li{margin:18px 0}</style><link rel="canonical" href="https://sosukehiguchi29-blip.github.io/umi-experience/">
+<meta property="og:title" content="小さなWeb体験3作">
+<meta property="og:description" content="その場で遊べて、友達に渡せる体験です。登録もダウンロードもいりません。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://sosukehiguchi29-blip.github.io/umi-experience/duet/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14100c">
+<link rel="canonical" href="https://sosukehiguchi29-blip.github.io/umi-experience/">
 <meta name="google-site-verification" content="iSQwfQeAeuA9lhE7MPdbcarSNMQ4IDfCheS5mxRfWTI" />
-</head>
+<style>
+*{box-sizing:border-box}html,body{margin:0}
+body{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;background:radial-gradient(90% 50% at 15% 0%,rgba(255,178,84,.14),transparent 55%),linear-gradient(180deg,#1d160f,#100c08);color:#f1e6cd;min-height:100dvh;padding:40px 18px calc(40px + env(safe-area-inset-bottom));line-height:1.9}
+main{max-width:560px;margin:auto}
+h1{font-size:clamp(28px,8vw,38px);letter-spacing:.06em;margin:0 0 8px}
+.lede{color:#cdbb96;margin:0 0 28px}
+.card{display:block;text-decoration:none;color:inherit;border:1px solid rgba(199,154,59,.35);border-radius:14px;padding:20px 20px 16px;margin:14px 0;background:rgba(255,240,210,.04)}
+.card:active{transform:scale(.99)}
+.card b{font-size:20px;letter-spacing:.05em}
+.card span{display:block;color:#cdbb96;font-size:14px;margin-top:4px}
+.card i{font-style:normal;color:#e8c97a;font-size:13px}
+.foot{color:#9b8663;font-size:12px;margin-top:26px}
+</style></head>
 <body><main><h1>小さなWeb体験3作</h1>
-<p>その場で遊べて、友達に渡せる体験です。登録もダウンロードもいりません。</p>
-<ul>
-<li><a href="duet/">今日の指先デュエット</a> ― リズム感テスト。お手本を聞いて太鼓をたたき、称号をもらう。</li>
-<li><a href="monster/">あいことばモンスター図鑑</a> ― 二択診断でモンスターが生まれ、友達と合体する。</li>
-<li><a href="star-relay/">星つなぎリレー</a> ― 星をひとつ置いて渡し、12人で星座を完成させる。</li>
-</ul></main><script>
-/* 実験の計測：回数だけを数える。名前・入力内容は送らない */
-window.countEvent=function(name){
-  try{fetch("https://abacus.jasoncameron.dev/hit/umi-experience-20261220/"+name,{mode:"no-cors",keepalive:true}).catch(()=>{});}catch(e){}
-};
+<p class="lede">その場で遊べて、友達に渡せる体験です。登録もダウンロードもいりません。</p>
+<a class="card" href="duet/"><b>今日の指先デュエット</b><span>リズム感テスト。お手本を聞いて太鼓をたたき、称号をもらう。</span><i>たたいてみる →</i></a>
+<a class="card" href="monster/"><b>あいことばモンスター図鑑</b><span>二択診断でモンスターが生まれ、友達と合体する。</span><i>生んでみる →</i></a>
+<a class="card" href="star-relay/"><b>星つなぎリレー</b><span>星をひとつ置いて渡し、12人で星座を完成させる。</span><i>星を置く →</i></a>
+<p class="foot">音が出る体験があります。静かな場所では音量に気をつけてください。</p>
+</main><script>
+window.countEvent=function(name){try{fetch("https://abacus.jasoncameron.dev/hit/umi-experience-20261220/"+name,{mode:"no-cors",keepalive:true}).catch(()=>{});}catch(e){}};
 countEvent("index-view");
-</script>
-</body></html>
+</script></body></html>

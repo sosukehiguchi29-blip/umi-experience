@@ -448,7 +448,6 @@ img,canvas,svg{max-width:100%}
   </div>
   <h1><span class="rubi">あいことばモンスター図鑑</span>あなたの子を、<br><span class="u">このノートに描きます。</span></h1>
   <p class="lede">休みの日の朝、布団か窓か。そんな<b>8つの二択</b>に答えるだけで、鉛筆で描かれたような子が1匹生まれます。友達の子と混ぜると、合体モンスターがこの図鑑に増えていきます。</p>
-  <button type="button" class="ghostbtn" id="demoMergeBtn" style="margin:10px 0 4px">合体シーンを見る</button>
 
   <!-- 友達リンクで来た人の着地画面 -->
   <section class="friendhero" id="friendHero">
@@ -1132,13 +1131,6 @@ function poke(box){
   if(navigator.vibrate)navigator.vibrate(8);
 }
 
-$("demoMergeBtn").addEventListener("click",()=>{
-  friend=Array.from({length:8},()=>Math.random()<.5?0:1);
-  friendSeed=(Math.random()*4294967296)>>>0;
-  answers=Array.from({length:8},()=>Math.random()<.5?0:1);
-  step=8;
-  finish();
-});
 document.addEventListener("click",e=>{
   const box=e.target.closest?e.target.closest(".monsterbox[data-code]"):null;
   if(box)poke(box);
